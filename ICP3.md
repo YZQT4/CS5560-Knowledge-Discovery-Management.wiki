@@ -1,0 +1,1 @@
+https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP3/screenshots/1.png
