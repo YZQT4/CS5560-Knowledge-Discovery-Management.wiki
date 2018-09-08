@@ -1,4 +1,4 @@
-Code: https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/tree/master/ICP1/code
+The screenshots for the result are shown as follow:
 <p><img src="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP3/screenshots/1.png" /></p>
 <p><img src="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP3/screenshots/2.png" /></p>
 <p><img src="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP3/screenshots/3.png" /></p>
@@ -15,3 +15,5 @@ Code: https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/tree/master
 <p><img src="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP3/screenshots/14.png" /></p>
 <p><img src="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP3/screenshots/15.png" /></p>
 <p><img src="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP3/screenshots/16.png" /></p>
+
+The link of code is shown as follow: https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/tree/master/ICP3/code
