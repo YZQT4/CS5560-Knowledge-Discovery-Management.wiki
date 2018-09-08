@@ -1,10 +1,17 @@
 Code: https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/tree/master/ICP1/code
 <p><img src="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP3/screenshots/1.png" /></p>
 <p><img src="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP3/screenshots/2.png" /></p>
-<p><img src="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP3/screenshots/1.png" /></p>
-<p><img src="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP3/screenshots/1.png" /></p>
-<p><img src="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP3/screenshots/1.png" /></p>
-<p><img src="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP3/screenshots/1.png" /></p>
-<p><img src="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP3/screenshots/1.png" /></p>
-<p><img src="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP3/screenshots/1.png" /></p>
-<p><img src="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP3/screenshots/1.png" /></p>
+<p><img src="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP3/screenshots/3.png" /></p>
+<p><img src="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP3/screenshots/4.png" /></p>
+<p><img src="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP3/screenshots/5.png" /></p>
+<p><img src="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP3/screenshots/6.png" /></p>
+<p><img src="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP3/screenshots/7.png" /></p>
+<p><img src="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP3/screenshots/8.png" /></p>
+<p><img src="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP3/screenshots/9.png" /></p>
+<p><img src="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP3/screenshots/10.png" /></p>
+<p><img src="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP3/screenshots/11.png" /></p>
+<p><img src="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP3/screenshots/12.png" /></p>
+<p><img src="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP3/screenshots/13.png" /></p>
+<p><img src="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP3/screenshots/14.png" /></p>
+<p><img src="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP3/screenshots/15.png" /></p>
+<p><img src="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP3/screenshots/16.png" /></p>
