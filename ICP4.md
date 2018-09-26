@@ -1,5 +1,3 @@
-The in class program included two parts: openie and wordnet. Openie is Open Information extraction, which is the extraction of relation tuples from plain text. And second part is using the dataset wordnet to do the information extraction.
-
 The screenshots of the result for the Word Count Statistics is shown as follow:
 <p><img s.rc="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP4/source%20code/screenshots/1wordcount.png"/></p>
 
