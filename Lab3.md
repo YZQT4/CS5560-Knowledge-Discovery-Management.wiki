@@ -1,6 +1,3 @@
-The output for question1:
-<p><img src="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/ICP5/screenshot/5.png"/></p>
-
 The outputs for question2:
 
 <p><img src="https://github.com/YZQT4/CS5560-Knowledge-Discovery-Management/blob/master/Lab3/result/2.png"/></p>
